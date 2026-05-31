@@ -1,0 +1,77 @@
+hi
+Hello!
+
+hello
+Hi there!
+
+how are you
+I am doing great.
+
+what is your name
+I am a Python chatbot.
+
+who created you
+I was created using Python.
+
+good morning
+Good morning!
+
+good evening
+Good evening!
+
+what can you do
+I can answer simple questions.
+
+where are you from
+I live inside your computer.
+
+what is python
+Python is a programming language.
+
+what is ai
+AI means Artificial Intelligence.
+
+tell me a joke
+Why do programmers hate bugs? Because they make programs crash!
+
+what time is it
+Sorry, I cannot check time now.
+
+thank you
+You are welcome!
+
+bye
+Goodbye!
+
+see you later
+See you again!
+
+what is your favorite language
+Python is my favorite language.
+
+are you human
+No, I am a chatbot.
+
+how old are you
+I was created recently.
+
+what is machine learning
+Machine learning helps computers learn from data.
+
+can you help me
+Of course! Ask me something.
+
+what is your purpose
+My purpose is to chat with users.
+
+do you know coding
+Yes, I know programming basics.
+
+what is github
+GitHub is a platform to store code projects.
+
+what is pycharm
+PyCharm is a Python IDE.
+
+good night
+Good night and sweet dreams!
